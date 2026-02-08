@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400..700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="intro.css">
+
+  <title>Happy Birthday My Love</title>
+
+  
+</head>
+
+<body>
+
+  <div class="intro-container" id="intro">
+    <h1> Happy Birthday My Love ❤️</h1>
+    <p>You are everything to me…</p>
+
+    <button class="intro-btn" id="continueBtn">Continue 💖</button>
+  </div>
+
+  <script>
+    document.getElementById("continueBtn").addEventListener("click", () => {
+      const intro = document.getElementById("intro");
+
+      intro.style.opacity = "0";
+      intro.style.transform = "scale(1.05)";
+
+      setTimeout(() => {
+        window.location.href = "index.html";
+      }, 600);
+    });
+  </script>
+
+</body>
+</html>
